@@ -62,6 +62,19 @@ Just a developer who likes building tools and understanding how things work unde
 
 ---
 
+### <img src="https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/folder-git-2.svg" width="18" height="18" valign="middle"/> Projects
+
+| Project | Description |
+| :--- | :--- |
+| [**RainCRP**](https://github.com/NotRainYuu/RainCRP) | Discord Custom Rich Presence for Windows, built with Tauri |
+| [**RixelDev**](https://github.com/NotRainYuu/RixelDev) | Rixel Hub, a multi-game Roblox script hub with a public API |
+| [**gitbot**](https://github.com/NotRainYuu/gitbot) | Discord bot and local daemon for GitHub sync, tracking and auto pulls |
+| [**Gettextfromvid**](https://github.com/NotRainYuu/Gettextfromvid) | Transcribe speech from video links or files with faster-whisper |
+| [**badgespoofer**](https://github.com/NotRainYuu/badgespoofer) | Discord playtime, games-played and HypeSquad tool |
+| [**byte-opensource**](https://github.com/NotRainYuu/byte-opensource) | Archived source of the Byte executor, external and website |
+
+---
+
 ### <img src="https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/mail.svg" width="18" height="18" valign="middle"/> Get In Touch
 
 <p align="left">
